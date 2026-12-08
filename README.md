@@ -35,7 +35,7 @@ Each level has its own look and movement rules, from standard platforming in the
 - **Shop:** Spend diamonds on a Speed Boost, Extra Life, Shield or the Oreo Outfit cosmetic.
 - **Animated sprites:** Frame-based animation for the player and enemies.
  
-![Gameplay](screenshots/gameplay.png)
+![Gameplay](gameplay.png)
  
 ## Levels
  
@@ -177,11 +177,11 @@ Developed by **<Your Name>**<!-- add teammates here if any -->.
  
 ### Main Menu
  
-![Main menu](screenshots/menu.png)
+![Main menu](menu.png)
  
 ### Gameplay
  
-![Gameplay](screenshots/gameplay.png)
+![Gameplay](gameplay.png)
  
 <!-- Optional: add a short GIF or a link to a demo video here -->
  
