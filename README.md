@@ -1,6 +1,6 @@
 # Oreo Escape: Cave Adventure Platformer
  
-![Main menu](tiles/menu.png)
+![Main menu](menu.png)
  
 ## Table of Contents
  
